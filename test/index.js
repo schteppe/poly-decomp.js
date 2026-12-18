@@ -74,6 +74,13 @@ module.exports = {
         test.done();
     },
 
+    removeTripleDuplicate: function(test){
+        var points = [[0,0], [1,0], [0,0], [0,0], [1,1], [0,1]];
+        polyDecomp.removeDuplicatePoints(points);
+        test.deepEqual(points, [[0,0], [1,0], [1,1], [0,1]]);
+        test.done();
+    },
+
     quickDecompExtraVisibilityTestFix: function(test){
         // This test checks that this bug is fixed: https://github.com/schteppe/poly-decomp.js/issues/8
         var path = [

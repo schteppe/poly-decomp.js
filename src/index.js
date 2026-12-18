@@ -623,7 +623,7 @@ function polygonRemoveDuplicatePoints(polygon, precision){
         for(var j=i-1; j>=0; --j){
             if(points_eq(pi, polygon[j], precision)){
                 polygon.splice(i,1);
-                continue;
+                break;
             }
         }
     }
